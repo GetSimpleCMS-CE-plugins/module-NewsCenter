@@ -1,9 +1,9 @@
 <?php
 /**
  * Module Name: News Center
- * Module ID:   newscenterposts
+ * Module ID:   newscenter
  * Description: Lists recent NewsCenter articles with status, author, and quick action links.
- * Version:     1.0
+ * Version:     1.1
  * Default W:   8
  * Default H:   4
  */
